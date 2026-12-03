@@ -50,6 +50,13 @@ ul.tight li,ol.tight li{margin:5px 0}
 .exam .et{margin:0 0 6px;font-weight:700;color:var(--exam);font-size:.9rem}
 .exam .tbl{background:var(--surface)}
 .red{color:var(--exam);font-weight:700}
+.jk{display:inline-block;font-size:.72rem;font-weight:700;color:#fff;background:#6b5ce7;border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:2px;white-space:nowrap}
+.exam.jok{background:#efedfd;box-shadow:inset 3px 0 0 #6b5ce7}
+.exam.jok .et{color:#6b5ce7}
+.qa{margin:0 0 10px}
+.qa .q{font-weight:700;margin:0 0 3px}
+.qa .a{margin:0;color:#6b5ce7;font-weight:700}
+.lg-jok{background:#6b5ce7;color:#fff}
 .n{font-family:var(--mono);font-size:.92em;background:var(--teal-soft);color:var(--teal);padding:0 5px;border-radius:5px;white-space:nowrap}
 pre.mol{font-family:var(--mono);font-size:.84rem;line-height:1.45;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;overflow-x:auto;margin:6px 0 12px}
 footer{margin-top:40px;color:var(--muted);font-size:.84rem}
@@ -69,11 +76,11 @@ nav.chips a.st{border-color:var(--exam);color:var(--exam)}
 <header class="top">
 <h1>의약품생체재료학 기말 요약본</h1>
 <p>1강(Introduction) · 2강(Natural polymers: Proteins) · 3강(Polysaccharides) · 4강(PEG) · 5강(PLGA) · 리포좀 특강을 정리했어요. 기말은 족보가 없어서, 슬라이드에서 <b>밑줄·굵게</b> 강조된 문장과 숫자를 출제 예상으로 표시했어요. 리포좀 쪽은 필기에 <b>“시험 출제”</b>라고 적힌 슬라이드를 그대로 표시해 뒀고, 2·3·4강도 필기본이 생겨서, 교수님이 <b>“시험문제”·“출제”·★</b>라고 적어둔 자리를 그대로 ★★로 옮겼어요. <b>5강(PLGA)만</b> 아직 필기 없는 원본이라 거기만 슬라이드 구조 기준이에요.</p>
-<div class="legend"><span class="lg-star2">★★ = 필기에 “시험문제”·“출제”라고 적힌 자리</span><span class="lg-star">★ = 출제 예상</span><span class="lg-num">초록 숫자 = 외울 숫자</span></div>
+<div class="legend"><span class="lg-star2">★★ = 필기에 “시험문제”·“출제”라고 적힌 자리</span><span class="lg-star">★ = 출제 예상</span><span class="lg-num">초록 숫자 = 외울 숫자</span><span class="lg-jok">기출 = 2024 기말 실제 출제</span></div>
 </header>
 
 <nav class="chips" aria-label="단원 바로가기">
-<a href="#map">범위 지도</a><span class="chipg">1강</span><a href="#l1">Introduction</a><span class="chipg">2강</span><a href="#l2a">단백질·젤라틴</a><a class="st" href="#l2b">알부민 ★★</a><a href="#l2c">Abraxane</a><a href="#l2d">당뇨·비만</a><span class="chipg">3강</span><a class="st" href="#p1">HA 그리기 ★★</a><a href="#p2">콘드로이틴</a><a class="st" href="#p3">키토산 ★★</a><span class="chipg">4강</span><a href="#g1">PEG 기원</a><a class="st" href="#g2">PEG화 원리 ★★</a><a class="st" href="#g3">한계점 ★★</a><span class="chipg">5강</span><a href="#r1">PLGA 기초</a><a class="st" href="#r2">방출 조절 ★★</a><a href="#r3">마이크로스피어</a><span class="chipg">리포좀</span><a href="#l3a">리포좀 기초</a><a href="#l3b">구조·역사</a><a class="st" href="#l3c">장단점 ★★</a><a href="#l3d">분류·제조</a><a href="#l3e">응용</a><span class="chipg">정리</span><a href="#nums">숫자 총정리</a>
+<a href="#map">범위 지도</a><a class="st" href="#jok">2024 기출</a><span class="chipg">1강</span><a href="#l1">Introduction</a><span class="chipg">2강</span><a href="#l2a">단백질·젤라틴</a><a class="st" href="#l2b">알부민 ★★</a><a href="#l2c">Abraxane</a><a href="#l2d">당뇨·비만</a><span class="chipg">3강</span><a class="st" href="#p1">HA 그리기 ★★</a><a href="#p2">콘드로이틴</a><a class="st" href="#p3">키토산 ★★</a><span class="chipg">4강</span><a href="#g1">PEG 기원</a><a class="st" href="#g2">PEG화 원리 ★★</a><a class="st" href="#g3">한계점 ★★</a><span class="chipg">5강</span><a href="#r1">PLGA 기초</a><a class="st" href="#r2">방출 조절 ★★</a><a href="#r3">마이크로스피어</a><span class="chipg">리포좀</span><a href="#l3a">리포좀 기초</a><a href="#l3b">구조·역사</a><a class="st" href="#l3c">장단점 ★★</a><a href="#l3d">분류·제조</a><a href="#l3e">응용</a><span class="chipg">정리</span><a href="#nums">숫자 총정리</a>
 </nav>
 
 <section id="map">
@@ -90,8 +97,62 @@ nav.chips a.st{border-color:var(--exam);color:var(--exam)}
 </tbody></table></div>
 </section>
 
+<section id="jok">
+<p class="kicker">참고 · 2024년 2학기 기출</p>
+<h2>작년 기말에 실제로 나온 문제</h2>
+<p class="lead"><b>교수님이 달라요.</b> 이건 <b>2024년 2학기 나동희 교수님</b> 기말(객관식 20문제, 1시간)의 22학번 연합 복기본이에요. 2026년 범위와 완전히 같지는 않지만 — 작년엔 <b>6강 덴드리머</b>가 있었고 리포좀 특강이 없었어요 — <b>1~5강은 범위가 거의 그대로</b>라서 “이 교수진이 어떤 깊이로 묻는지”를 보는 데는 아주 쓸모 있어요. 복기본이 완전하지 않아서 <b>20문제 중 10문제만</b> 남아 있어요(9~18번 소실).</p>
+
+<div class="exam jok"><p class="et">복기된 10문제 — 답까지</p>
+<div class="tbl"><table>
+<thead><tr><th>#</th><th>문제</th><th>답</th><th>해당 강의</th></tr></thead><tbody>
+<tr><td><b>1</b></td><td>빈칸: “생체재료는 면역반응을 일으키지 않는 <b>biocompatible</b>해야 하고, 그리고 (　　)해야 체내에서 안전하게 분해된다”</td><td><b>biodegradable</b></td><td>1강</td></tr>
+<tr><td><b>2</b></td><td>다음 중 <b>natural polymer가 아닌</b> 것은? (HA / 키토산 / 알긴산 / <b>poly lactic acid</b> / 콘드로이틴 설페이트)</td><td><b>④ poly lactic acid</b><br><span class="red">합성 폴리머</span></td><td>2·3·5강</td></tr>
+<tr><td><b>3</b></td><td>peptide와 protein을 나누는 <b>기준</b>은?</td><td><b>① size</b> (아미노산 개수·크기)</td><td>2강 ①</td></tr>
+<tr><td><b>4</b></td><td><b>Gila monster</b>(독도마뱀)에서 얻어지는 약물은?</td><td><b>① exenatide</b></td><td>2강 ④</td></tr>
+<tr><td><b>5</b></td><td><b>합성 펩타이드</b>의 기술적 장점으로 <b>옳지 않은</b> 것은?</td><td>복기 불확실<br>(①②③은 모두 <b>맞는</b> 설명)</td><td>2강 ①</td></tr>
+<tr><td><b>7</b></td><td>GLP-1 계열 약물 중 <b>반감기가 가장 긴</b> 것은?</td><td><b>⑤ Semaglutide</b><br><span class="n">≈ 165 h</span></td><td>2강 ④</td></tr>
+<tr><td><b>8</b></td><td>PLGA의 <b>biodegradable에 기여하는 반응</b>은?</td><td><b>① hydrolysis</b><br><span class="red">에스터 결합의 가수분해</span></td><td>5강 ①</td></tr>
+<tr><td><b>19</b></td><td>PEG에서 <b>monomethoxy PEG(mPEG)</b>를 쓰는 이유는?</td><td><b>⑤ PEG 간의 cross-linking 방지</b></td><td>4강 ②</td></tr>
+<tr><td><b>20</b></td><td>α-interferon에 비해 <b>PEG-α-interferon</b>을 쓸 때의 이점은?</td><td>복기본 표시 <b>③ 면역원성 감소</b><br><span class="red">(①반감기 증가도 사실이라 문항이 불확실)</span></td><td>4강 ②·③</td></tr>
+<tr><td>6·9~18</td><td colspan="3" class="red">복기 실패 — 남아 있지 않음</td></tr>
+</tbody></table></div></div>
+
+<div class="exam jok"><p class="et">이 기출에서 읽어야 할 것 — 출제 경향 5가지</p>
+<ol class="tight">
+<li><b>정의 한 단어를 빈칸으로 묻는다</b> (1번). <span class="red">biocompatible ↔ biodegradable</span>의 구분이 1강의 핵심이고, 이건 <b>4강 PEG의 한계</b>에서 그대로 다시 나와요 — <b>PEG는 biocompatible하지만 biodegradable하지는 않다</b>. 올해 필기에도 교수님이 이 문장을 따로 적어두셨어요.</li>
+<li><b>천연 vs 합성을 분류시킨다</b> (2번). HA·키토산·알긴산·콘드로이틴은 천연, <b>PLA·PLGA·PEG는 합성</b>. 강의 전체가 “천연 → 합성” 흐름이라 분류 문제는 거의 확정이에요.</li>
+<li><b>약물의 출처·유래를 묻는다</b> (4번). Gila monster → exenatide처럼 <b>“어디서 왔는가”</b>가 그대로 한 문제. 올해 범위에서 같은 성격인 것: 키틴의 출처 3가지(갑각류·진균·두족류), BSA의 B는 bovine, 콜라겐 → 젤라틴.</li>
+<li><b>반감기 숫자를 서로 비교시킨다</b> (7번). 절대값을 외우기보다 <span class="red">순서</span>를 외우세요 — GLP-1 천연 ≪ Exenatide ＜ Liraglutide ＜ <b>Semaglutide</b>. 4강 반감기 표를 교수님이 “암기 X, <b>해석</b>할 줄 알아야 함”이라고 하신 것과 정확히 같은 결이에요.</li>
+<li><b>분해 반응의 이름을 묻는다</b> (8번). PLGA는 <b>에스터 결합의 가수분해(hydrolysis)</b>. 산화·환원·광분해가 아니에요. 5강에서 가장 확실한 한 문제.</li>
+</ol>
+</div>
+
+<div class="exam jok"><p class="et">19번이 짚은 포인트 — mPEG를 왜 쓰는가 (올해도 유효)</p>
+<p>작년에 실제로 나왔고, 올해 4강에도 그대로 있는 내용이에요.</p>
+<ul class="tight">
+<li>보통의 PEG는 <b>양 끝에 –OH가 2개</b>인 <b>이관능성(bifunctional)</b>이에요. 그대로 반응시키면 PEG 한 가닥이 <span class="red">단백질 두 개를 양쪽에 매달아 가교(cross-linking)</span>시켜 버려요.</li>
+<li>그래서 한쪽 끝을 <b>메틸기로 막은</b> <span class="red">monomethoxy PEG (mPEG)</span>, 즉 CH₃O–(CH₂CH₂O)<sub>n</sub>–CH₂CH₂–OH를 써요. 반응할 수 있는 끝이 <b>하나뿐</b>이라 <b>단관능성(monofunctional)</b>이 되고, 가교가 생기지 않아요.</li>
+<li>한 줄: <b>“–OH가 두 개면 양쪽에 붙어 엉킨다. 그래서 한쪽을 막는다.”</b></li>
+</ul>
+</div>
+
+<div class="exam jok"><p class="et">작년과 올해의 범위 차이</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th>2024 (나동희 교수님)</th><th>2026 (최재용 교수님 외)</th></tr></thead><tbody>
+<tr><td>1강</td><td>폴리머란 무엇인가</td><td>Introduction — 같음</td></tr>
+<tr><td>2강</td><td>천연고분자 — 알부민</td><td>Natural polymers — 같음</td></tr>
+<tr><td>3강</td><td>다당류 — HA 위주</td><td>Polysaccharides — 같음</td></tr>
+<tr><td>4강</td><td>페길화</td><td>PEG — 같음</td></tr>
+<tr><td>5강</td><td>PLGA 합성폴리머</td><td>PLGA — 같음</td></tr>
+<tr><td>6강 / 특강</td><td class="red"><b>덴드리머</b></td><td class="red"><b>리포좀 특강</b></td></tr>
+</tbody></table></div>
+<p class="red" style="font-weight:700">1~5강은 사실상 같은 범위예요. 마지막 한 덩어리만 덴드리머 → 리포좀으로 바뀌었어요. 그러니 위 기출의 1~5강 문제들은 올해도 그대로 유효하다고 보면 돼요.</p>
+<p>형식 참고: <b>객관식 20문제 / 1시간</b>이었어요. 서술형이 없었다면 “그리기”나 “4가지를 쓰시오” 같은 올해 필기의 표시는 <b>객관식 보기 식별</b>로 나올 가능성도 염두에 두세요.</p>
+</div>
+</section>
+
 <section id="l1">
-<p class="kicker">1강 · Introduction</p>
+<p class="kicker">1강 · Introduction<span class="jk">2024 기출 1번</span></p>
 <h2>의약품 생체재료와 고분자 기초</h2>
 <div class="exam"><p class="et"><span class="s">★</span>정의 (출제 예상)</p>
 <p><b>Pharmaceutical Biomaterials</b>: 생물학적 시스템과 적합한 재료를 개발·응용하여 <span class="red">약물전달(drug delivery), 조직공학(tissue engineering), 재생의학(regenerative medicine)</span>에 쓰는 다학제 분야. 생체재료는 생물학적 시스템과 <b>안전하고 효과적으로 상호작용</b>하도록 설계된다.</p></div>
@@ -296,7 +357,7 @@ nav.chips a.st{border-color:var(--exam);color:var(--exam)}
 </section>
 
 <section id="l2d">
-<p class="kicker">2강 ④ · Diabetes / Obesity</p>
+<p class="kicker">2강 ④ · Diabetes / Obesity<span class="jk">2024 기출 4·7번</span></p>
 <h2>지방산을 붙여서 알부민에 태우기</h2>
 
 <div class="exam hot"><p class="et"><span class="s">★★</span>GLP-1의 다기관 작용 — 필기에 <span class="red">“시험문제”</span> + ★★★</p>
@@ -644,7 +705,7 @@ nav.chips a.st{border-color:var(--exam);color:var(--exam)}
 </section>
 
 <section id="g2">
-<p class="kicker">4강 ② · Why &amp; How</p>
+<p class="kicker">4강 ② · Why &amp; How<span class="jk">2024 기출 19·20번</span></p>
 <h2>왜 PEG화인가, 그리고 PEG화 화학</h2>
 
 <div class="exam hot"><p class="et"><span class="s">★★</span>Why PEGylation? — 필기에 ★★★ + 빨간 박스로 따로 써두신 답</p>
@@ -817,7 +878,7 @@ nav.chips a.st{border-color:var(--exam);color:var(--exam)}
 </section>
 
 <section id="r1">
-<p class="kicker">5강 ① · PLGA</p>
+<p class="kicker">5강 ① · PLGA<span class="jk">2024 기출 8번</span></p>
 <h2>생분해성 합성 고분자 PLGA</h2>
 
 <div class="exam"><p class="et"><span class="s">★</span>제약 생체재료의 두 가지 필수 조건 (정의 출제 예상)</p>
